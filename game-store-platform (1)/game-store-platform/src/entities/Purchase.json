@@ -1,0 +1,8 @@
+{
+  "id": "string",
+  "gameId": "string",
+  "userId": "string",
+  "purchaseDate": "string",
+  "pricePaid": "number"
+}
+

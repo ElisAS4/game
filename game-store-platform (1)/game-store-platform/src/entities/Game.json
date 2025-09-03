@@ -1,0 +1,11 @@
+{
+  "id": "string",
+  "title": "string",
+  "description": "string",
+  "price": "number",
+  "developerId": "string",
+  "releaseDate": "string",
+  "genre": "string",
+  "imageUrl": "string"
+}
+
